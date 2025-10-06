@@ -5,7 +5,7 @@ import { Link } from "react-router-dom"
 
 
 function Navbar(){
-    const [isOpen, setIsOpen] = useState(true)
+    const [isOpen, setIsOpen] = useState(false)
 
     function handleClick(){
         setIsOpen(!isOpen)
@@ -20,7 +20,7 @@ function Navbar(){
                     </span>
                 </Link>
                 <button 
-                className="w-fit h-fit space-y-1 rounded-md border-3 md:hidden relative"
+                className="w-fit h-fit space-y-1 rounded-md  md:hidden relative"
                 onClick={handleClick}>
                     {
                     isOpen?
