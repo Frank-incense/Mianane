@@ -30,20 +30,20 @@ function Navbar(){
                 }
                 </button>
                 <div className="space-x-5 montserrat hidden md:flex items-center" style={{'--fw':'200'}}>
-                    <Link><span className="text-lg hover:font-normal">Home</span></Link>
-                    <Link><span className="text-lg hover:font-normal">Our Services</span></Link>
-                    <Link><span className="text-lg hover:font-normal">Our Story</span></Link>
-                    <Link><span className="text-lg hover:font-normal">Contact Us</span></Link>
+                    <Link to="/"><span className="text-lg hover:font-normal">Home</span></Link>
+                    <Link to="/our-services"><span className="text-lg hover:font-normal">Our Services</span></Link>
+                    <Link to="/"><span className="text-lg hover:font-normal">Our Story</span></Link>
+                    <Link to="/"><span className="text-lg hover:font-normal">Contact Us</span></Link>
                 </div>
                 
             </div>
             {
                 isOpen &&
                 <div className="flex flex-col w-[90%] mx-auto montserrat space-y-4 mt-5 transition-discrete duration-1000" style={{'--fw':'200'}}>
-                    <Link><span className="text-lg w-full hover:font-normal">Home</span></Link>
-                    <Link><span className="text-lg w-full hover:font-normal">Our Services</span></Link>
-                    <Link><span className="text-lg w-full hover:font-normal">Our Story</span></Link>
-                    <Link><span className="text-lg w-full hover:font-normal">Contact Us</span></Link>
+                    <Link to="/"><span className="text-lg w-full hover:font-normal">Home</span></Link>
+                    <Link to="/"><span className="text-lg w-full hover:font-normal">Our Services</span></Link>
+                    <Link to="/"><span className="text-lg w-full hover:font-normal">Our Story</span></Link>
+                    <Link to="/"><span className="text-lg w-full hover:font-normal">Contact Us</span></Link>
                 </div>
             }
         </nav>
